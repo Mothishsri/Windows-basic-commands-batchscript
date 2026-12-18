@@ -25,7 +25,8 @@ Execute the necessary commands/batch file for the desired output.
 
 # WINDOWS COMMANDS:
 ## Exercise 1: Basic Directory and File Operations
-Create a directory named "MyLab" on the desktop.
+Create a directory named "Myfolder" on the desktop.
+<img width="822" height="102" alt="image" src="https://github.com/user-attachments/assets/2d2109d2-ae81-4a7a-8d33-e0699c57a102" />
 
 
 ## COMMAND AND OUTPUT
